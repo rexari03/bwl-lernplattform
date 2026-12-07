@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BWL Studio — Interaktive Lernplattform</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell" id="appShell">
+    <aside class="sidebar" id="sidebar" aria-label="Kursnavigation">
+      <div class="sidebar-header">
+        <a href="#dashboard" class="brand" id="brandLink">
+          <span class="brand-mark" aria-hidden="true">B</span>
+          <span class="brand-text">
+            <strong>BWL Studio</strong>
+            <small>FH Grundlagen</small>
+          </span>
+        </a>
+        <button class="icon-btn sidebar-close-btn" id="sidebarCloseBtn" aria-label="Menü schließen" title="Schließen">
+          ✕
+        </button>
+      </div>
+
+      <nav class="sidebar-quick-nav" aria-label="Hauptbereiche">
+        <a href="#dashboard" class="nav-pill" data-route="dashboard">
+          <span class="nav-icon">⌂</span>
+          <span>Übersicht</span>
+        </a>
+        <a href="#labs" class="nav-pill" data-route="labs">
+          <span class="nav-icon">◈</span>
+          <span>20 Labore</span>
+        </a>
+        <a href="#flashcards" class="nav-pill" data-route="flashcards">
+          <span class="nav-icon">⧉</span>
+          <span>Karteikarten</span>
+        </a>
+        <a href="#exam" class="nav-pill" data-route="exam">
+          <span class="nav-icon">✓</span>
+          <span>Klausur-Simulator</span>
+        </a>
+        <a href="#glossary" class="nav-pill" data-route="glossary">
+          <span class="nav-icon">§</span>
+          <span>Glossar &amp; Formeln</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-divider">Lehrplan (19 Kapitel)</div>
+      <div class="sidebar-curriculum" id="sidebarCurriculum"></div>
+
+      <div class="sidebar-footer">
+        <div class="progress-summary-box">
+          <div class="progress-row">
+            <span>Lernfortschritt</span>
+            <strong id="sidebarProgressPct">0%</strong>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="sidebarProgressFill" style="width: 0%"></div>
+          </div>
+          <small id="sidebarProgressMeta">0 von 19 Kapiteln gemeistert</small>
+        </div>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Navigation öffnen" title="Navigation">
+            ☰
+          </button>
+          <div class="breadcrumb" id="topbarBreadcrumb">Übersicht</div>
+        </div>
+
+        <div class="topbar-search-wrap">
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input
+              type="search"
+              id="globalSearchInput"
+              placeholder="Thema, Begriff oder Formel suchen… ( / )"
+              autocomplete="off"
+              aria-label="Globale Suche"
+            />
+          </div>
+          <div class="search-dropdown hidden" id="searchDropdown" role="listbox"></div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="progress-pill" id="topbarProgressPill" title="Abgeschlossene Kapitel">
+            <span class="dot"></span>
+            <span id="topbarProgressText">0 / 19</span>
+          </div>
+          <button class="icon-btn" id="themeToggleBtn" aria-label="Farbschema wechseln" title="Hell / Dunkel wechseln">
+            <span id="themeIcon">☾</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="main-content" id="mainContent" tabindex="-1">
+        <!-- Dynamic view renders here -->
+      </main>
+    </div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
