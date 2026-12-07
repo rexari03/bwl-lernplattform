@@ -2,6 +2,8 @@
 
 Eine vollständige, rein clientseitige und interaktive BWL-Lernplattform (HTML5, CSS3, ES-Module ohne externe Abhängigkeiten) zu allen Grundlagen der Betriebswirtschaftslehre.
 
+**Live-Demo (GitHub Pages):** https://rexari03.github.io/bwl-lernplattform/
+
 ## Inhalte
 
 - **5 Module & 19 Kapitel:**
